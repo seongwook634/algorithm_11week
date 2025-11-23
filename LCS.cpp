@@ -1,4 +1,4 @@
-/*#include <iostream>
+#include <iostream>
 #include <vector>
 #include <string>
 using namespace std;
@@ -45,4 +45,5 @@ int main() {
     cout << "LCS = " << lcs << endl;
 
     return 0;
-}*/
+}
+
